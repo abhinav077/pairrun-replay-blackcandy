@@ -1,0 +1,29 @@
+# From `pairrun init --yes` (1.4.0). Changes by hand are marked (hand).
+version: 1
+
+app:
+  build: >-
+    bundle config set --local path vendor/bundle
+    && bundle config set --local without 'development test'
+    && bundle install
+    && echo 'Rails.application.config.tap { |c| c.force_ssl = c.assume_ssl = false; c.hosts.clear }' > config/initializers/zz_pairrun.rb
+    && npm ci
+    && RAILS_ENV=production SECRET_KEY_BASE=pairrun-test-key-only-not-secret bin/rails assets:precompile
+    && env -u DATABASE_URL -u PRIMARY_DATABASE_URL -u CACHE_DATABASE_URL -u CABLE_DATABASE_URL -u QUEUE_DATABASE_URL RAILS_ENV=production SECRET_KEY_BASE=pairrun-test-key-only-not-secret bin/rails db:prepare
+  # (hand) build: `db:prepare`. The app's server runs its job queue inside Puma, which stops at
+  # once when the queue's tables aren't there, and pairrun seeds only after the app is up.
+  start: env -u DATABASE_URL -u PRIMARY_DATABASE_URL -u CACHE_DATABASE_URL -u CABLE_DATABASE_URL -u QUEUE_DATABASE_URL RAILS_ENV=production SECRET_KEY_BASE=pairrun-test-key-only-not-secret bin/rails server -b 127.0.0.1 -p $PORT
+  ready: /up
+  # (hand) seed: music to show; the app's own seeds make only a user.
+  seed: env -u DATABASE_URL -u PRIMARY_DATABASE_URL -u CACHE_DATABASE_URL -u CABLE_DATABASE_URL -u QUEUE_DATABASE_URL RAILS_ENV=production SECRET_KEY_BASE=pairrun-test-key-only-not-secret bin/rails runner db/pairrun_seed.rb
+
+# (hand)
+auth:
+  setup: perf/login.setup.ts
+
+flows:
+  - perf/home.spec.ts
+  - perf/albums.spec.ts
+  - perf/album.spec.ts
+
+blocking: on

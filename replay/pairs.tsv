@@ -1,0 +1,45 @@
+pr510	510	2e4b98b348592d5cd83964568433ea32164a5e42	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	Merge/release 3.2.2
+pr507	507	4eeca7f6f585d9609e794c799ffd9fefc8ac00bb	2e4b98b348592d5cd83964568433ea32164a5e42	feat: add recently played albums API
+pr506	506	2303154f7247a3714f1a26c2dd3c4213e36ee50a	4eeca7f6f585d9609e794c799ffd9fefc8ac00bb	feat: show favorite playlist first on playlists page
+pr505	505	9f6e0db333cd9732fb7c878a3feff89d03c92fd1	2303154f7247a3714f1a26c2dd3c4213e36ee50a	feat: sessions management
+pr486	486	6c36030c60c6de223058e7beeca92582b173efaf	9f6e0db333cd9732fb7c878a3feff89d03c92fd1	Add playlist creation from add dialog
+pr503	503	c01a7785466d33d7b5495dbb166ba7bf8bd4865d	6c36030c60c6de223058e7beeca92582b173efaf	refactor: remove Concern suffix from model concerns
+pr502	502	564a027b96f866d48e6e3845de9ac688971d7c99	c01a7785466d33d7b5495dbb166ba7bf8bd4865d	fix: unload html5 audio nodes when switching songs
+pr501	501	fe41d6ddaff6431aff94b786bcbed0397b4773fb	564a027b96f866d48e6e3845de9ac688971d7c99	fix: upgrade brakeman
+pr496	496	bd70eba441a13ea137a548577c09db9041e00c3e	fe41d6ddaff6431aff94b786bcbed0397b4773fb	feat: add lyrics support
+pr497	497	9b5013c7fd130fb095dde3f0d664683778d8f7fb	bd70eba441a13ea137a548577c09db9041e00c3e	fix: keep dialogs from reopening after a redirect back
+aa01	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa02	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa03	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa04	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa05	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa06	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa07	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa08	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa09	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa10	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa11	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa12	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa13	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa14	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa15	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa16	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa17	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa18	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa19	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa20	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa21	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa22	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa23	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa24	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa25	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa26	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa27	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa28	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa29	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa30	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa31	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa32	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa33	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+aa34	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	A/A: the newest merged commit against itself
+try	-	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	a3b2a4c10b57c2bdf8866e62ce599ae9439d2ef3	Trial of the setup, quick mode, not counted
