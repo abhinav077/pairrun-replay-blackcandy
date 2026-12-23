@@ -1,0 +1,17 @@
+{
+  "id": "pr496",
+  "pr": "496",
+  "base": "bd70eba441a13ea137a548577c09db9041e00c3e",
+  "merged": "fe41d6ddaff6431aff94b786bcbed0397b4773fb",
+  "b": "ef344664e4bda602d915f5616b4823ef12d27abf",
+  "p": "7c6c6ebcfda5823a7751269a6ad37590068655ad",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "AMD EPYC 7763 64-Core Processor",
+  "run": "51393725406",
+  "attempt": "1",
+  "finished": "2026-12-23T17:52:15Z",
+  "image": "20261214.36.1",
+  "minutes": 9.4
+}
