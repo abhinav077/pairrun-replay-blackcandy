@@ -1,0 +1,14 @@
+diff --git a/app/controllers/albums_controller.rb b/app/controllers/albums_controller.rb
+index 8206737..dda3772 100644
+--- a/app/controllers/albums_controller.rb
++++ b/app/controllers/albums_controller.rb
+@@ -8,8 +8,7 @@ class AlbumsController < ApplicationController
+   before_action :get_sort_option, only: [ :index ]
+ 
+   def index
+-    records = Album.includes(:artist)
+-      .with_attached_cover_image
++    records = Album.with_attached_cover_image
+       .filter_records(filter_params)
+       .sort_records(*sort_params)
+ 
